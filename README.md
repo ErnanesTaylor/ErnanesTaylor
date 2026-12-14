@@ -1,6 +1,6 @@
 # Olá, eu sou o Ernanes 👋
 
-**Desenvolvedor Python · Estudante de Pentest · +7 anos em TI**
+**Desenvolvedor Python · Estudante de Pentest.**
 
 Sou formado em Análise e Desenvolvimento de Sistemas e trabalho com tecnologia há mais de 7 anos. Hoje meu foco é unir **desenvolvimento** e **segurança da informação**: programo principalmente em Python e estou me preparando para a certificação **SYCP (Solyd Certified Pentester)**.
 
